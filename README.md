@@ -1,5 +1,5 @@
 <!-- Banner / Title -->
-<h1 align="center">❄️🔥 slothFrost — Code. Hack. Chill. 🔥❄️</h1>
+<h1 align="center">❄️🔥 thefrostC — Code. Hack. Chill. 🔥❄️</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/From-Tanzania%20🇹🇿-brightgreen?style=for-the-badge" />
@@ -10,7 +10,7 @@
 
 ---
 
-### 👋 World! I’m **slothFrost**
+### 👋 World! I’m **theFrostC**
 
 I’m a **Computer Science student**, **Full-Stack Developer**, and **Ethical Hacker** melting bugs and freezing threats straight from **Tanzania 🇹🇿**.
 
@@ -86,6 +86,6 @@ I’m on a quest to:
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HotFrost&label=Profile%20Views&color=brightgreen&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=theFrostC&label=Profile%20Views&color=brightgreen&style=for-the-badge" alt="Profile Views"/>
 </p>
 
